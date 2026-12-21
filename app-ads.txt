@@ -1,0 +1,2 @@
+# app-ads.txt - authorized sellers for the Union Creative apps.
+google.com, pub-8471285385870915, DIRECT, f08c47fec0942fa0
