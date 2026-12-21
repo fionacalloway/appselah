@@ -176,6 +176,15 @@
     .typo-sample { font-size: 2.2rem; color: var(--ivory); line-height: 1.15; }
     .typo-meta h3 { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
     .typo-meta p { font-size: 0.92rem; color: var(--muted-light); font-weight: 300; }
+    .palette-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; }
+    .palette-card { flex: 1 1 240px; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+    .palette-name { font-family: 'Inter', sans-serif; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; }
+    .palette-aa { font-family: 'Newsreader', serif; font-size: 2.3rem; line-height: 1.15; margin-top: 6px; }
+    .palette-line { font-family: 'Inter', sans-serif; font-size: 0.78rem; margin-top: 2px; }
+    .palette-pills { display: flex; gap: 8px; }
+    .palette-pill { font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 500; padding: 6px 12px; border-radius: 999px; }
+    .palette-dots { display: flex; gap: 6px; margin-top: 12px; }
+    .palette-dots span { display: block; width: 20px; height: 20px; border-radius: 50%; }
     @media (max-width: 920px) {
       .split, .values-grid, .typo-row { grid-template-columns: 1fr; gap: 24px; }
     }
@@ -399,7 +408,47 @@
             <p>Used for the SELAH wordmark and the headlines on this website.</p>
           </div>
         </div>
-        <p style="max-width:60ch;font-size:0.92rem;font-weight:300;line-height:1.7;color:var(--muted-light);margin-top:8px;">Colour follows the app: forest-green accents on warm cream (#F6F4EE) in the light theme, and ivory text on deep slate (#171E1C) for reading at night.</p>
+        <div class="palette-row">
+          <div class="palette-card" style="background:#F6F4EE;color:#242923;border:1px solid #E3E0D6;">
+            <div>
+              <div class="palette-name" style="color:#526C5A;">Light</div>
+              <div class="palette-aa" style="color:#242923;">Aa</div>
+              <div class="palette-line" style="color:#687067;">Warm cream, forest green and soft gold.</div>
+            </div>
+            <div>
+              <div class="palette-pills">
+                <span class="palette-pill" style="background:#526C5A;color:#FBFAF5;">Read</span>
+                <span class="palette-pill" style="background:#F2E4B8;color:#242923;">Highlight</span>
+              </div>
+              <div class="palette-dots">
+                <span style="background:#F6F4EE;border:1px solid #E3E0D6;" title="#F6F4EE"></span>
+                <span style="background:#242923;" title="#242923"></span>
+                <span style="background:#526C5A;" title="#526C5A"></span>
+                <span style="background:#B58A56;" title="#B58A56"></span>
+              </div>
+            </div>
+          </div>
+          <div class="palette-card" style="background:#171E1C;color:#F0F0E8;border:1px solid #39443E;">
+            <div>
+              <div class="palette-name" style="color:#A7B9A4;">Dark</div>
+              <div class="palette-aa" style="color:#F0F0E8;">Aa</div>
+              <div class="palette-line" style="color:#B2B9AE;">Deep slate with sage and warm gold.</div>
+            </div>
+            <div>
+              <div class="palette-pills">
+                <span class="palette-pill" style="background:#A7B9A4;color:#141B18;">Read</span>
+                <span class="palette-pill" style="background:#3B5945;color:#F0F0E8;">Highlight</span>
+              </div>
+              <div class="palette-dots">
+                <span style="background:#171E1C;border:1px solid #39443E;" title="#171E1C"></span>
+                <span style="background:#F0F0E8;" title="#F0F0E8"></span>
+                <span style="background:#A7B9A4;" title="#A7B9A4"></span>
+                <span style="background:#D0AC78;" title="#D0AC78"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="max-width:60ch;font-size:0.92rem;font-weight:300;line-height:1.7;color:var(--muted-light);margin-top:14px;">Both themes come from the same palette the app reads in - serif Scripture, a green accent and a warm gold for highlights.</p>
       </div>
     </section>
   </main>
